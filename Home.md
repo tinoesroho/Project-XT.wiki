@@ -6,3 +6,10 @@ Welcome to the Project-XT wiki!
 [[How to add new maps|AddNewMaps]]
 
 [[How to modify perks|Perks.fos]]
+
+# For SDK Contributors
+[[Github Tutorial|HowToUseGithub]]
+
+[[How to port features|PortFeaturesTutorial]]
+
+[[Code Style Guide|CodeStyleGuide]]
